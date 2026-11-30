@@ -45,3 +45,4 @@ async function displayProjects() {
 }
 
 displayProjects();
+git status --short
