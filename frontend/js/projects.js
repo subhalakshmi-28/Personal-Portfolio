@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/projects";
+const API_URL = "https://personal-portfolio-api-eshn.onrender.com/api/projects";
 
 const projectContainer = document.getElementById("project-container");
 
